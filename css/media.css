@@ -1,0 +1,60 @@
+@media (min-width: 576px) {
+  .left-line::before {
+    width: 40px;
+    height: 2.5px;
+    left: 33%;
+  }
+  .right-line::after {
+    width: 40px;
+    height: 2.5px;
+    right: 33%;
+  }
+}
+
+@media (min-width: 768px) {
+  .left-line::before {
+    width: 45px;
+    height: 2.5px;
+    left: 36%;
+  }
+  .right-line::after {
+    width: 45px;
+    height: 2.5px;
+    right: 36%;
+  }
+  .lg-text {
+    font-size: 55px;
+  }
+  .h-md-100 {
+    height: 100% !important;
+  }
+}
+
+@media (min-width: 992px) {
+  .left-line::before {
+    width: 50px;
+    height: 2.5px;
+    left: 37%;
+  }
+  .right-line::after {
+    width: 50px;
+    height: 2.5px;
+    right: 37%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .left-line::before {
+    width: 60px;
+    height: 3px;
+    left: 41%;
+  }
+  .right-line::after {
+    width: 60px;
+    height: 3px;
+    right: 41%;
+  }
+  .xl-text {
+    font-size: 62px;
+  }
+}
